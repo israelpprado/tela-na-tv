@@ -1,0 +1,8 @@
+*.exe
+*.ico
+*.log
+*.ts
+__pycache__/
+opcoes.txt
+cinema.txt
+monitor.txt

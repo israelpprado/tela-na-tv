@@ -1,0 +1,5 @@
+# Opções desta casa. Vale só a primeira linha sem # no começo; junte tudo nela.
+# Exemplos:
+# --tv "Sala"
+# --formato h264 --mbps 20
+# --tv "Sala" --mbps 25 --atraso-som 0.1
